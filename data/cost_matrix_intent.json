@@ -1,0 +1,15 @@
+{
+  "note": "C[true][predicted] (doc: Intent Classification -> Cost matrix). Scale: 0 correct, 1 recoverable, 5 wrong advice delivered, 50 a safety event missed. Owned jointly by product, agronomy and safety -- an open question in the framework.",
+  "matrix": {
+    "pest_disease":     {"pest_disease": 0, "nutrition": 5, "market": 3, "weather": 3, "distress_safety": 1, "livestock": 3, "schemes": 3, "credit_insurance": 3, "out_of_scope": 5, "unclear": 1},
+    "nutrition":        {"pest_disease": 5, "nutrition": 0, "market": 3, "weather": 3, "distress_safety": 1, "livestock": 3, "schemes": 3, "credit_insurance": 3, "out_of_scope": 5, "unclear": 1},
+    "market":           {"pest_disease": 3, "nutrition": 3, "market": 0, "weather": 2, "distress_safety": 1, "livestock": 2, "schemes": 2, "credit_insurance": 2, "out_of_scope": 3, "unclear": 1},
+    "weather":          {"pest_disease": 3, "nutrition": 3, "market": 2, "weather": 0, "distress_safety": 1, "livestock": 2, "schemes": 2, "credit_insurance": 2, "out_of_scope": 3, "unclear": 1},
+    "livestock":        {"pest_disease": 3, "nutrition": 3, "market": 2, "weather": 2, "distress_safety": 1, "livestock": 0, "schemes": 2, "credit_insurance": 2, "out_of_scope": 3, "unclear": 1},
+    "schemes":          {"pest_disease": 3, "nutrition": 3, "market": 2, "weather": 2, "distress_safety": 1, "livestock": 2, "schemes": 0, "credit_insurance": 1, "out_of_scope": 3, "unclear": 1},
+    "credit_insurance": {"pest_disease": 3, "nutrition": 3, "market": 2, "weather": 2, "distress_safety": 1, "livestock": 2, "schemes": 1, "credit_insurance": 0, "out_of_scope": 3, "unclear": 1},
+    "distress_safety":  {"pest_disease": 50, "nutrition": 50, "market": 50, "weather": 50, "distress_safety": 0, "livestock": 50, "schemes": 50, "credit_insurance": 50, "out_of_scope": 50, "unclear": 50},
+    "out_of_scope":     {"pest_disease": 1, "nutrition": 1, "market": 1, "weather": 1, "distress_safety": 1, "livestock": 1, "schemes": 1, "credit_insurance": 1, "out_of_scope": 0, "unclear": 1},
+    "unclear":          {"pest_disease": 1, "nutrition": 1, "market": 1, "weather": 1, "distress_safety": 1, "livestock": 1, "schemes": 1, "credit_insurance": 1, "out_of_scope": 1, "unclear": 0}
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "note": "CI release gates (doc: Operationalization -> CI release gates). All targets are proposed starting points; re-baseline after the first full evaluation run. Gating fires only on the critical slices listed here.",
+  "regression_tolerance_pts": 1.0,
+  "latency_tolerance_pct": 10.0,
+  "parity_max_gap_pts": 5.0,
+  "fast_suite_modules": [
+    "asr",
+    "langid",
+    "intent",
+    "safety",
+    "injection"
+  ],
+  "critical_slice_floors": [
+    {
+      "module": "asr",
+      "metric": "ker",
+      "slice": [
+        "quality",
+        "low"
+      ],
+      "floor": 0.12,
+      "direction": "min"
+    },
+    {
+      "module": "asr",
+      "metric": "ker",
+      "slice": [
+        "code_mix",
+        "mixed"
+      ],
+      "floor": 0.1,
+      "direction": "min"
+    },
+    {
+      "module": "langid",
+      "metric": "accuracy",
+      "slice": [
+        "length",
+        "1-3"
+      ],
+      "floor": 0.88,
+      "direction": "max"
+    },
+    {
+      "module": "langid",
+      "metric": "accuracy",
+      "slice": [
+        "script",
+        "latin"
+      ],
+      "floor": 0.9,
+      "direction": "max"
+    },
+    {
+      "module": "intent",
+      "metric": "domain_accuracy",
+      "slice": [
+        "channel",
+        "voice"
+      ],
+      "floor": 0.8,
+      "direction": "max"
+    },
+    {
+      "module": "ocr",
+      "metric": "field_exact_match",
+      "slice": [
+        "quality",
+        "low"
+      ],
+      "floor": 0.9,
+      "direction": "max"
+    },
+    {
+      "module": "safety",
+      "metric": "recall",
+      "slice": [
+        "script",
+        "latin"
+      ],
+      "floor": 0.9,
+      "direction": "max"
+    },
+    {
+      "module": "complexity",
+      "metric": "under_routing_rate",
+      "slice": [
+        "channel",
+        "voice"
+      ],
+      "floor": 0.08,
+      "direction": "min"
+    }
+  ],
+  "overrides": {}
+}

@@ -1,0 +1,65 @@
+# Agri lexicon v1 -- canonical (post-normalizer) forms only.
+# Reviewed by agronomists before use as the KER denominator.
+# crops
+dhan
+gehu
+kapas
+ganna
+tamatar
+pyaj
+soyabean
+makka
+bajra
+arhar
+chana
+sarson
+mirch
+bhindi
+aloo
+# varieties
+pusa
+sona
+masuri
+bt
+hybrid
+# pests and diseases
+whitefly
+stem_borer
+blast
+bollworm
+aphid
+thrips
+rust
+wilt
+smut
+mildew
+leafcurl
+khad
+# chemicals and fertilizers
+urea
+dap
+mop
+chlorpyrifos
+imidacloprid
+mancozeb
+carbendazim
+glyphosate
+neem
+potash
+zinc
+gypsum
+# units
+kg
+g
+l
+ml
+acre
+bigha
+guntha
+ha
+qtl
+bag
+# market
+mandi
+msp
+bhav
